@@ -1,4 +1,10 @@
-# Simple LoRa setup for Internet of Things (IoT) messaging 
+# LoraFlow is JSON based messaging system for LoRa modules
+* Single Channel
+* Simple addressing
+* Low power consumption (only 0.15mA with Arduino mini)
+![GreenHouse example](https://github.com/loraflow-net/loraflow/blob/master/img/greenhouse.png)
+
+## Why Lora is perfect tool for Internet of Things (IoT) messaging?
 ## Benefits: 
 * Long distance (up to 8km)
 * Energy efficient
@@ -15,8 +21,6 @@
 ### Meter reading
 - [x] Environment monitor, telemetry data (temp/humidity data sensors)
 - [x] Smart agriculture (Autonomous greenhouse)
-
-![GreenHouse example](https://github.com/loraflow-net/loraflow/blob/master/img/greenhouse.png)
 
 
 
