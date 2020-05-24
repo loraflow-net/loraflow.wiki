@@ -16,5 +16,7 @@
 - [x] Environment monitor, telemetry data (temp/humidity data sensors)
 - [x] Smart agriculture (Autonomous greenhouse)
 
+![GreenHouse example](https://github.com/loraflow-net/loraflow/blob/master/img/greenhouse.png)
+
 
 
