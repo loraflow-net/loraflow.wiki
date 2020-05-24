@@ -3,8 +3,9 @@
 * Long distance (up to 8km)
 * Energy efficient
 * Cheap hardware
-* No existing infrastructure is required
 * Hardware is small in size
+* No existing infrastructure is required
+
 
 ## Potential solutions/applications:
 ### Smart home
