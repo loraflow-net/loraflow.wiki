@@ -6,14 +6,14 @@
 * No existing infrastructure is required
 * Hardware is small in size
 
-Potential solutions/applications:
+### Potential solutions/applications:
 * Smart home
-* 1. security systems (motion sensors, automatic lights)
-* 2. device wireless control
-* 3. telemetry data (temp/humidity data sensors)
+- [x] security systems (motion sensors, automatic lights)
+- [x] device wireless control
+- [x] telemetry data (temp/humidity data sensors)
 * Meter reading
-* 1. Environment monitor, telemetry data (temp/humidity data sensors)
-* 2. Smart agriculture (Autonomous greenhouse)
+- [x] Environment monitor, telemetry data (temp/humidity data sensors)
+- [x] Smart agriculture (Autonomous greenhouse)
 
 
 
