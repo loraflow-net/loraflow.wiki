@@ -5,6 +5,7 @@
 ![GreenHouse example](https://github.com/loraflow-net/loraflow/blob/master/img/greenhouse.png)
 
 ## Installation
+0) **Type “sudo raspi-config” and enable serial communication under  “Interfacing Options” > Serial**
 1) Install packages
 - sudo apt install python3-pip 
 - python3 -m pip install pyserial
