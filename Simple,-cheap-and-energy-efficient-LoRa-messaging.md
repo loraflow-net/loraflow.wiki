@@ -6,10 +6,10 @@
 
 ## Installation
 1) Install packages
-sudo apt install python3-pip 
-python3 -m pip install pyserial
-python3 -m pip install RPi.GPIO
-python3 -m pip install websocket-client
+- sudo apt install python3-pip 
+- python3 -m pip install pyserial
+- python3 -m pip install RPi.GPIO
+- python3 -m pip install websocket-client
 
 2) git clone https://github.com/loraflow-net/loraflow.git
 3) chmod +x loraflow/install
