@@ -15,7 +15,7 @@
 2) git clone https://github.com/loraflow-net/loraflow.git
 3) chmod +x loraflow/install
 4) ./loraflow/install
-5) "sudo nano -w loraflow/loraflow.py" and add onlinedb.net API KEY (Free Service)
+5) "sudo nano -w /usr/local/bin/loraflow.py" and add onlinedb.net API KEY (Free Service)
 
 ## Why Lora is perfect technology for IoT messaging?
 ## Benefits: 
